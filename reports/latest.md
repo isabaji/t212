@@ -1,4 +1,4 @@
-# Bot report — 7 days to 2026-11-22
+# Bot report — 7 days to 2026-11-30
 
 ## Trades (last 7 days)
 
@@ -21,21 +21,21 @@
 
 ## News archive
 
-- 19 days archived (2026-10-27 → 2026-11-20), 5 in this period
-- buy-grade symbol-days this period: 40 (NWSA×4, RHHBY×3, AS×2, YMM×2, ZIM×2, PANW×2, WMT×2, CYTK×1)
-- sell-grade symbol-days this period: 12 (UNH×2, INTC×1, MSTR×1, TCEHY×1, JPM×1, BABA×1, BE×1, GPI×1)
-- latest day (2026-11-20): most negative SNDK -0.50, BE -0.43, BABA -0.43; most positive BJ +0.62, KEYS +0.58, ESTC +0.52
-- score sources this period: own 175, peers:HD+TSLA 1, peers:MSFT+NVDA 1
+- 24 days archived (2026-10-27 → 2026-11-27), 5 in this period
+- buy-grade symbol-days this period: 44 (DELL×3, ABBV×2, BBIO×2, HPE×2, NWSA×2, RHHBY×2, YMM×2, ANF×2)
+- sell-grade symbol-days this period: 8 (BOOT×1, HSIC×1, MCD×1, NVDA×1, SLDE×1, CAT×1, CRWV×1, VRTX×1)
+- latest day (2026-11-27): most negative CRWV -0.45, VRTX -0.42, ASTS -0.26; most positive PFGC +0.80, BLSH +0.63, TSLA +0.49
+- score sources this period: own 189, peers:AAPL+NVDA 1
 
 ## Discovered universe
 
-- 729 names seen all-time, 225 in this period, 109 eligible to trade
-- not eligible: market cap below minimum ×100, average dollar volume below minimum ×10, no market-cap/volume data ×3, lookup failed: KeyError ×3
-- newest: AADX (Applied Aerospace & Defense, 2026-11-20), ACN (Accenture, 2026-11-20), ADNT (Adient, 2026-11-20), AIT (Applied Industrial Technologies, 2026-11-20), AIV (Apartment Investment and Management, 2026-11-20), ALB (Albemarle, 2026-11-20), APD (Air Products and Chemicals, 2026-11-20), AVNT (Avient, 2026-11-20), BJ (BJ's Wholesale Club, 2026-11-20), BKE (Buckle, 2026-11-20)
+- 803 names seen all-time, 208 in this period, 118 eligible to trade
+- not eligible: market cap below minimum ×71, average dollar volume below minimum ×11, lookup failed: KeyError ×5, no market-cap/volume data ×3
+- newest: ADC (Agree Realty, 2026-11-27), ADV (Advantage Solutions, 2026-11-27), AGCO (AGCO, 2026-11-27), AGI (Alamos Gold, 2026-11-27), AMSF (AMERISAFE, 2026-11-27), BNY (Bank of New York Mellon, 2026-11-27), GRO (Brazil Potash, 2026-11-27), IPST (IP Strategy Holdings, 2026-11-27), QBTS (D-Wave Quantum, 2026-11-27), ADP (Automatic Data Processing, 2026-11-26)
 
 ## Earnings in the next 7 days
 
-- ADSK (2026-11-24), DELL (2026-11-24), DKS (2026-11-24), MDT (2026-11-24)
+- MRVL (2026-12-01), CRM (2026-12-02), M (2026-12-02), IOT (2026-12-03), RY (2026-12-03)
 
 ## Cycle log
 
