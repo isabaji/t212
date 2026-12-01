@@ -6475,6 +6475,242 @@
         "score": 0.2913,
         "total": 9
       }
+    },
+    "2026-11-30": {
+      "AAP": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 7
+      },
+      "AMAT": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.5543,
+        "total": 5
+      },
+      "AMZN": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 10
+      },
+      "ANT": {
+        "n": 11,
+        "pos": 0.727,
+        "score": 0.1995,
+        "total": 18
+      },
+      "ASH": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.3354,
+        "total": 7
+      },
+      "BLSH": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.4446,
+        "total": 3
+      },
+      "BROS": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.3799,
+        "total": 2
+      },
+      "CNI": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.6272,
+        "total": 3
+      },
+      "COIN": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.3758,
+        "total": 13
+      },
+      "CRM": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 7
+      },
+      "DELL": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.3769,
+        "total": 11
+      },
+      "DIS": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.2651,
+        "total": 9
+      },
+      "EVR": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.4639,
+        "total": 5
+      },
+      "EXE": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.3829,
+        "total": 5
+      },
+      "GOOGL": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.2773,
+        "total": 12
+      },
+      "GPI": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.226,
+        "total": 10
+      },
+      "GS": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.4682,
+        "total": 15
+      },
+      "IBRX": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 6
+      },
+      "IONQ": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2215,
+        "total": 8
+      },
+      "JEF": {
+        "n": 9,
+        "pos": 0.889,
+        "score": 0.3943,
+        "total": 9
+      },
+      "JNJ": {
+        "n": 15,
+        "pos": 1.0,
+        "score": 0.75,
+        "total": 20
+      },
+      "KNTK": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.2163,
+        "total": 16
+      },
+      "LIND": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.3536,
+        "total": 9
+      },
+      "LNG": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.4269,
+        "total": 10
+      },
+      "LULU": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.436,
+        "total": 7
+      },
+      "MDT": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.6178,
+        "total": 9
+      },
+      "MNDY": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3252,
+        "total": 7
+      },
+      "MSTR": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.537,
+        "total": 11
+      },
+      "NVDA": {
+        "n": 12,
+        "pos": 0.333,
+        "score": -0.0551,
+        "total": 26
+      },
+      "NWSA": {
+        "n": 8,
+        "pos": 0.875,
+        "score": 0.3578,
+        "total": 13
+      },
+      "PFE": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.3735,
+        "total": 4
+      },
+      "RBRK": {
+        "n": 10,
+        "pos": 1.0,
+        "score": 0.6256,
+        "total": 16
+      },
+      "RIG": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "SLDE": {
+        "n": 4,
+        "pos": 0.25,
+        "score": -0.147,
+        "total": 4
+      },
+      "SPCX": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.2167,
+        "total": 17
+      },
+      "TRGP": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.2163,
+        "total": 15
+      },
+      "TSLA": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.3342,
+        "total": 16
+      },
+      "U": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 6
+      },
+      "VRTX": {
+        "n": 7,
+        "pos": 0.286,
+        "score": -0.2728,
+        "total": 10
+      }
     }
   }
 }
