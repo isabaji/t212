@@ -6935,6 +6935,243 @@
         "score": -0.3799,
         "total": 3
       }
+    },
+    "2026-12-03": {
+      "ABBV": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.3362,
+        "total": 12
+      },
+      "ABT": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.773,
+        "total": 7
+      },
+      "AMZN": {
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.1949,
+        "total": 15
+      },
+      "AXP": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.7616,
+        "total": 6
+      },
+      "BMNR": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.3799,
+        "total": 5
+      },
+      "BSX": {
+        "n": 10,
+        "pos": 0.9,
+        "score": 0.418,
+        "total": 15
+      },
+      "CRM": {
+        "n": 24,
+        "pos": 0.417,
+        "score": -0.1548,
+        "total": 31
+      },
+      "DAL": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0059,
+        "total": 5
+      },
+      "DCI": {
+        "n": 8,
+        "pos": 1.0,
+        "score": 0.4692,
+        "total": 15
+      },
+      "EXE": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.3298,
+        "total": 7
+      },
+      "FIVE": {
+        "n": 10,
+        "pos": 0.9,
+        "score": 0.4949,
+        "total": 18
+      },
+      "FND": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.8337,
+        "total": 4
+      },
+      "GEV": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.5142,
+        "total": 12
+      },
+      "GOOGL": {
+        "n": 4,
+        "pos": 0.5,
+        "score": -0.0174,
+        "total": 11
+      },
+      "GPI": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.3335,
+        "total": 6
+      },
+      "GRAB": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.4621,
+        "total": 3
+      },
+      "GS": {
+        "n": 11,
+        "pos": 0.909,
+        "score": 0.4987,
+        "total": 19
+      },
+      "HRB": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.5879,
+        "total": 3
+      },
+      "HRL": {
+        "n": 5,
+        "pos": 0.0,
+        "score": -0.6603,
+        "total": 12
+      },
+      "HSY": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 9
+      },
+      "ILMN": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.4738,
+        "total": 9
+      },
+      "IONQ": {
+        "n": 8,
+        "pos": 1.0,
+        "score": 0.2634,
+        "total": 14
+      },
+      "M": {
+        "n": 10,
+        "pos": 0.7,
+        "score": 0.3686,
+        "total": 18
+      },
+      "MRVL": {
+        "n": 9,
+        "pos": 0.778,
+        "score": 0.2965,
+        "total": 15
+      },
+      "MSFT": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3807,
+        "total": 9
+      },
+      "NET": {
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.0114,
+        "total": 8
+      },
+      "NG": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 4
+      },
+      "NVDA": {
+        "n": 28,
+        "pos": 0.5,
+        "score": -0.0391,
+        "src": "peers:CRM+MSFT",
+        "total": 24
+      },
+      "NVO": {
+        "n": 12,
+        "pos": 1.0,
+        "score": 0.6189,
+        "total": 17
+      },
+      "NWSA": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0837,
+        "total": 13
+      },
+      "OSK": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "POST": {
+        "n": 3,
+        "pos": 0.667,
+        "score": -0.0141,
+        "total": 3
+      },
+      "SAIC": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.4621,
+        "total": 5
+      },
+      "SPCX": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.1085,
+        "total": 11
+      },
+      "STM": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.2499,
+        "total": 14
+      },
+      "TNL": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 3
+      },
+      "TSLA": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.2408,
+        "total": 18
+      },
+      "VSXY": {
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.3194,
+        "total": 10
+      },
+      "YMM": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.5952,
+        "total": 3
+      }
     }
   }
 }
