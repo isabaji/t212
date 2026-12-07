@@ -1,4 +1,4 @@
-# Bot report — 7 days to 2026-11-30
+# Bot report — 7 days to 2026-12-07
 
 ## Trades (last 7 days)
 
@@ -21,21 +21,21 @@
 
 ## News archive
 
-- 24 days archived (2026-10-27 → 2026-11-27), 5 in this period
-- buy-grade symbol-days this period: 44 (DELL×3, ABBV×2, BBIO×2, HPE×2, NWSA×2, RHHBY×2, YMM×2, ANF×2)
-- sell-grade symbol-days this period: 8 (BOOT×1, HSIC×1, MCD×1, NVDA×1, SLDE×1, CAT×1, CRWV×1, VRTX×1)
-- latest day (2026-11-27): most negative CRWV -0.45, VRTX -0.42, ASTS -0.26; most positive PFGC +0.80, BLSH +0.63, TSLA +0.49
-- score sources this period: own 189, peers:AAPL+NVDA 1
+- 28 days archived (2026-10-27 → 2026-12-04), 4 in this period
+- buy-grade symbol-days this period: 53 (GS×3, NWSA×3, BLSH×2, JNJ×2, MDT×2, ABT×2, BSX×2, ILMN×2)
+- sell-grade symbol-days this period: 5 (HRL×2, AMD×1, DB×1, NVDA×1)
+- latest day (2026-12-04): most negative DB -0.76, HRL -0.58, NVDA -0.39; most positive YMM +0.81, TEVA +0.78, CLF +0.72
+- score sources this period: own 170, peers:CRM+MSFT 1
 
 ## Discovered universe
 
-- 803 names seen all-time, 208 in this period, 118 eligible to trade
-- not eligible: market cap below minimum ×71, average dollar volume below minimum ×11, lookup failed: KeyError ×5, no market-cap/volume data ×3
-- newest: ADC (Agree Realty, 2026-11-27), ADV (Advantage Solutions, 2026-11-27), AGCO (AGCO, 2026-11-27), AGI (Alamos Gold, 2026-11-27), AMSF (AMERISAFE, 2026-11-27), BNY (Bank of New York Mellon, 2026-11-27), GRO (Brazil Potash, 2026-11-27), IPST (IP Strategy Holdings, 2026-11-27), QBTS (D-Wave Quantum, 2026-11-27), ADP (Automatic Data Processing, 2026-11-26)
+- 891 names seen all-time, 220 in this period, 118 eligible to trade
+- not eligible: market cap below minimum ×87, average dollar volume below minimum ×8, lookup failed: KeyError ×5, no market-cap/volume data ×2
+- newest: AAT (American Assets Trust, 2026-12-04), AKAM (Akamai Technologies, 2026-12-04), ALVO (Alvotech, 2026-12-04), BAH (Booz Allen Hamilton, 2026-12-04), BLBD (Blue Bird, 2026-12-04), CHPT (ChargePoint, 2026-12-04), CLF (Cleveland-Cliffs, 2026-12-04), CMPS (Compass Pathways, 2026-12-04), CTEV (Claritev, 2026-12-04), CURV (Torrid, 2026-12-04)
 
 ## Earnings in the next 7 days
 
-- MRVL (2026-12-01), CRM (2026-12-02), M (2026-12-02), IOT (2026-12-03), RY (2026-12-03)
+- GME (2026-12-08), LULU (2026-12-08), ADBE (2026-12-09), AVGO (2026-12-09), ORCL (2026-12-14)
 
 ## Cycle log
 
