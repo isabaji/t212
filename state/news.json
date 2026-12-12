@@ -8426,6 +8426,224 @@
         "score": 0.0,
         "total": 12
       }
+    },
+    "2026-12-12": {
+      "ABT": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.411,
+        "total": 8
+      },
+      "AGX": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.5027,
+        "total": 3
+      },
+      "ALK": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0149,
+        "total": 5
+      },
+      "AMZN": {
+        "n": 5,
+        "pos": 0.6,
+        "score": 0.0135,
+        "total": 7
+      },
+      "ANET": {
+        "n": 6,
+        "pos": 0.833,
+        "score": 0.2148,
+        "total": 11
+      },
+      "ANT": {
+        "n": 3,
+        "pos": 0.333,
+        "score": 0.0433,
+        "total": 13
+      },
+      "ASX": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.4405,
+        "total": 6
+      },
+      "AVGO": {
+        "n": 8,
+        "pos": 1.0,
+        "score": 0.5338,
+        "total": 11
+      },
+      "BILL": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.4621,
+        "total": 4
+      },
+      "BROS": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1386,
+        "total": 7
+      },
+      "CAT": {
+        "n": 7,
+        "pos": 0.143,
+        "score": -0.2811,
+        "total": 10
+      },
+      "COST": {
+        "n": 10,
+        "pos": 0.7,
+        "score": 0.0643,
+        "total": 22
+      },
+      "GME": {
+        "n": 13,
+        "pos": 0.077,
+        "score": -0.2603,
+        "total": 21
+      },
+      "GPI": {
+        "n": 7,
+        "pos": 0.714,
+        "score": 0.1274,
+        "total": 16
+      },
+      "GTES": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.4621,
+        "total": 3
+      },
+      "ICE": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.4621,
+        "total": 2
+      },
+      "JEF": {
+        "n": 7,
+        "pos": 1.0,
+        "score": 0.602,
+        "total": 11
+      },
+      "JPM": {
+        "n": 9,
+        "pos": 0.667,
+        "score": 0.1712,
+        "total": 16
+      },
+      "KBH": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.4621,
+        "total": 4
+      },
+      "LLY": {
+        "n": 12,
+        "pos": 0.917,
+        "score": 0.5771,
+        "total": 16
+      },
+      "MDT": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.308,
+        "total": 8
+      },
+      "META": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3009,
+        "total": 7
+      },
+      "NFLX": {
+        "n": 7,
+        "pos": 0.714,
+        "score": 0.1719,
+        "total": 16
+      },
+      "NVDA": {
+        "n": 4,
+        "pos": 0.0,
+        "score": -0.379,
+        "total": 15
+      },
+      "NWSA": {
+        "n": 9,
+        "pos": 0.778,
+        "score": 0.3307,
+        "total": 17
+      },
+      "PFE": {
+        "n": 6,
+        "pos": 0.833,
+        "score": 0.2257,
+        "total": 16
+      },
+      "PFG": {
+        "n": 7,
+        "pos": 0.0,
+        "score": -0.345,
+        "total": 12
+      },
+      "PFGC": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.8337,
+        "total": 3
+      },
+      "PL": {
+        "n": 10,
+        "pos": 0.3,
+        "score": -0.2238,
+        "total": 19
+      },
+      "POST": {
+        "n": 3,
+        "pos": 0.667,
+        "score": -0.1044,
+        "total": 3
+      },
+      "SLDE": {
+        "n": 7,
+        "pos": 0.143,
+        "score": -0.0961,
+        "total": 7
+      },
+      "SPCX": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.332,
+        "total": 13
+      },
+      "TSLA": {
+        "n": 6,
+        "pos": 0.333,
+        "score": -0.1782,
+        "total": 18
+      },
+      "UPS": {
+        "n": 6,
+        "pos": 0.167,
+        "score": -0.1294,
+        "total": 13
+      },
+      "YMM": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.537,
+        "total": 4
+      },
+      "YOU": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.537,
+        "total": 12
+      }
     }
   }
 }
