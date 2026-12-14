@@ -1,4 +1,4 @@
-# Bot report — 7 days to 2026-12-07
+# Bot report — 7 days to 2026-12-14
 
 ## Trades (last 7 days)
 
@@ -21,21 +21,21 @@
 
 ## News archive
 
-- 28 days archived (2026-10-27 → 2026-12-04), 4 in this period
-- buy-grade symbol-days this period: 53 (GS×3, NWSA×3, BLSH×2, JNJ×2, MDT×2, ABT×2, BSX×2, ILMN×2)
-- sell-grade symbol-days this period: 5 (HRL×2, AMD×1, DB×1, NVDA×1)
-- latest day (2026-12-04): most negative DB -0.76, HRL -0.58, NVDA -0.39; most positive YMM +0.81, TEVA +0.78, CLF +0.72
-- score sources this period: own 170, peers:CRM+MSFT 1
+- 33 days archived (2026-10-27 → 2026-12-12), 5 in this period
+- buy-grade symbol-days this period: 32 (AVGO×3, AVAV×2, NWSA×2, CRCL×1, NVO×1, POST×1, RBLX×1, RDY×1)
+- sell-grade symbol-days this period: 9 (NVDA×2, ANT×1, COGT×1, LYFT×1, THO×1, LULU×1, TOL×1, GS×1)
+- latest day (2026-12-12): most negative NVDA -0.38, PFG -0.34, CAT -0.28; most positive JEF +0.60, LLY +0.58, AVGO +0.53
+- score sources this period: own 185, peers:AVGO+NVDA 2
 
 ## Discovered universe
 
-- 891 names seen all-time, 220 in this period, 118 eligible to trade
-- not eligible: market cap below minimum ×87, average dollar volume below minimum ×8, lookup failed: KeyError ×5, no market-cap/volume data ×2
-- newest: AAT (American Assets Trust, 2026-12-04), AKAM (Akamai Technologies, 2026-12-04), ALVO (Alvotech, 2026-12-04), BAH (Booz Allen Hamilton, 2026-12-04), BLBD (Blue Bird, 2026-12-04), CHPT (ChargePoint, 2026-12-04), CLF (Cleveland-Cliffs, 2026-12-04), CMPS (Compass Pathways, 2026-12-04), CTEV (Claritev, 2026-12-04), CURV (Torrid, 2026-12-04)
+- 983 names seen all-time, 244 in this period, 128 eligible to trade
+- not eligible: market cap below minimum ×105, average dollar volume below minimum ×6, lookup failed: KeyError ×3, no market-cap/volume data ×2
+- newest: AFCG (Advanced Flower Capital, 2026-12-12), AGX (Argan, 2026-12-12), ASTR (Astra Space, 2026-12-12), AVD (American Vanguard, 2026-12-12), CAL (Caleres, 2026-12-12), CLDI (Calidi Biotherapeutics, 2026-12-12), FGL (Founder Group, 2026-12-12), FIZZ (National Beverage, 2026-12-12), ISRLF (Israel Acquisitions, 2026-12-12), KBH (KB Home, 2026-12-12)
 
 ## Earnings in the next 7 days
 
-- GME (2026-12-08), LULU (2026-12-08), ADBE (2026-12-09), AVGO (2026-12-09), ORCL (2026-12-14)
+- ORCL (2026-12-14), ABM (2026-12-16), ACN (2026-12-17), NKE (2026-12-17)
 
 ## Cycle log
 
