@@ -8850,6 +8850,249 @@
         "score": 0.0842,
         "total": 17
       }
+    },
+    "2026-12-16": {
+      "AAPL": {
+        "n": 16,
+        "pos": 0.438,
+        "score": -0.0721,
+        "src": "peers:AVGO+MSFT+NVDA",
+        "total": 11
+      },
+      "ACI": {
+        "n": 3,
+        "pos": 0.0,
+        "score": -0.2323,
+        "total": 8
+      },
+      "ALL": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.4621,
+        "total": 5
+      },
+      "AMH": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 2
+      },
+      "AMT": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.3799,
+        "total": 1
+      },
+      "ANT": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.2703,
+        "total": 13
+      },
+      "ASX": {
+        "n": 3,
+        "pos": 0.667,
+        "score": -0.0066,
+        "total": 4
+      },
+      "AVGO": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.2013,
+        "total": 12
+      },
+      "AZN": {
+        "n": 12,
+        "pos": 0.917,
+        "score": 0.2396,
+        "total": 26
+      },
+      "BAC": {
+        "n": 10,
+        "pos": 0.4,
+        "score": 0.0387,
+        "total": 17
+      },
+      "CHKP": {
+        "n": 4,
+        "pos": 0.25,
+        "score": -0.2286,
+        "total": 7
+      },
+      "CTSH": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2442,
+        "total": 7
+      },
+      "DTE": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 5
+      },
+      "GME": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.3882,
+        "total": 8
+      },
+      "GPI": {
+        "n": 9,
+        "pos": 0.778,
+        "score": 0.3201,
+        "total": 21
+      },
+      "GRAL": {
+        "n": 20,
+        "pos": 1.0,
+        "score": 0.7242,
+        "total": 22
+      },
+      "GS": {
+        "n": 3,
+        "pos": 0.333,
+        "score": 0.0982,
+        "total": 15
+      },
+      "HEI": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.452,
+        "total": 11
+      },
+      "JEF": {
+        "n": 9,
+        "pos": 0.667,
+        "score": 0.2972,
+        "total": 11
+      },
+      "M": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.367,
+        "total": 2
+      },
+      "MSFT": {
+        "n": 4,
+        "pos": 0.5,
+        "score": -0.2398,
+        "total": 11
+      },
+      "NDSN": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.6156,
+        "total": 8
+      },
+      "NET": {
+        "n": 8,
+        "pos": 1.0,
+        "score": 0.4094,
+        "total": 17
+      },
+      "NVDA": {
+        "n": 9,
+        "pos": 0.333,
+        "score": -0.2168,
+        "total": 20
+      },
+      "NVS": {
+        "n": 8,
+        "pos": 1.0,
+        "score": 0.795,
+        "total": 11
+      },
+      "NWSA": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.025,
+        "total": 16
+      },
+      "ORCL": {
+        "n": 17,
+        "pos": 0.941,
+        "score": 0.4103,
+        "total": 25
+      },
+      "OTEX": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.3544,
+        "total": 3
+      },
+      "PFE": {
+        "n": 11,
+        "pos": 0.364,
+        "score": -0.2031,
+        "total": 21
+      },
+      "PFG": {
+        "n": 7,
+        "pos": 0.0,
+        "score": -0.4367,
+        "total": 10
+      },
+      "POST": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.3799,
+        "total": 3
+      },
+      "RRC": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.7163,
+        "total": 3
+      },
+      "RSG": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "RYTM": {
+        "n": 9,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 20
+      },
+      "UNH": {
+        "n": 7,
+        "pos": 0.571,
+        "score": 0.2668,
+        "total": 14
+      },
+      "VG": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 5
+      },
+      "VLTO": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1611,
+        "total": 3
+      },
+      "WM": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 4
+      },
+      "WRBY": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.0592,
+        "total": 5
+      },
+      "YMM": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 8
+      }
     }
   }
 }
