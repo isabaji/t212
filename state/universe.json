@@ -1160,9 +1160,9 @@
     "reason": "ok"
   },
   "BA": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "Boeing",
     "reason": "watchlist"
@@ -1274,7 +1274,7 @@
   "BBW": {
     "checked": "2026-12-12",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Build-A-Bear Workshop",
     "reason": "market cap below minimum"
@@ -1304,9 +1304,9 @@
     "reason": "market cap below minimum"
   },
   "BCS": {
-    "checked": "2026-11-04",
+    "checked": "2026-12-17",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-11-04",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "Barclays",
     "reason": "ok"
@@ -1336,9 +1336,9 @@
     "reason": "ok"
   },
   "BE": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-17",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "Bloom Energy",
     "reason": "ok"
@@ -1354,7 +1354,7 @@
   "BETR": {
     "checked": "2026-12-15",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Better Home & Finance Holding",
     "reason": "market cap below minimum"
@@ -1743,6 +1743,14 @@
     "name": "BrightView",
     "reason": "market cap below minimum"
   },
+  "BW": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": false,
+    "name": "Babcock & Wilcox Enterprises",
+    "reason": "market cap below minimum"
+  },
   "BXSL": {
     "checked": "2026-12-04",
     "first_seen": "2026-11-23",
@@ -1927,6 +1935,14 @@
     "name": "Consensus Cloud Solutions",
     "reason": "market cap below minimum"
   },
+  "CDNL": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": false,
+    "name": "Cardinal Infrastructure Group",
+    "reason": "market cap below minimum"
+  },
   "CDNS": {
     "checked": "2026-12-07",
     "first_seen": "2026-10-27",
@@ -2010,7 +2026,7 @@
   "CHGA": {
     "checked": "2026-12-12",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Change Agents",
     "reason": "market cap below minimum"
@@ -2026,7 +2042,7 @@
   "CHHE": {
     "checked": "2026-12-16",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "China Health Industries",
     "reason": "market cap below minimum"
@@ -2200,9 +2216,9 @@
     "reason": "ok"
   },
   "CMPGY": {
-    "checked": "2026-11-25",
+    "checked": "2026-12-17",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Compass",
     "reason": "average dollar volume below minimum"
@@ -2362,7 +2378,7 @@
   "COUV": {
     "checked": "2026-12-12",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Corporate Universe",
     "reason": "market cap below minimum"
@@ -3562,7 +3578,7 @@
   "GEV": {
     "checked": "2026-12-11",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "GE Vernova",
     "reason": "ok"
@@ -3714,7 +3730,7 @@
   "GOOS": {
     "checked": "2026-12-11",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Canada Goose",
     "reason": "market cap below minimum"
@@ -3966,6 +3982,14 @@
     "liquid": false,
     "name": "Hapag-Lloyd",
     "reason": "average dollar volume below minimum"
+  },
+  "HPP": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": false,
+    "name": "Hudson Pacific Properties",
+    "reason": "market cap below minimum"
   },
   "HRB": {
     "checked": "2026-12-03",
@@ -4240,9 +4264,9 @@
     "reason": "ok"
   },
   "IONQ": {
-    "checked": "2026-11-30",
+    "checked": "2026-12-17",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "IonQ",
     "reason": "ok"
@@ -4847,6 +4871,14 @@
     "name": "Leishen Energy Holding",
     "reason": "market cap below minimum"
   },
+  "LTBR": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": false,
+    "name": "Lightbridge",
+    "reason": "market cap below minimum"
+  },
   "LUKOY": {
     "checked": "2026-11-25",
     "first_seen": "2026-11-25",
@@ -5359,10 +5391,18 @@
     "name": "Minerals Technologies",
     "reason": "market cap below minimum"
   },
+  "MTZ": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": true,
+    "name": "MasTec",
+    "reason": "ok"
+  },
   "MU": {
     "checked": "2026-12-15",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "Micron Technology",
     "reason": "ok"
@@ -5544,9 +5584,9 @@
     "reason": "market cap below minimum"
   },
   "NRGV": {
-    "checked": "2026-11-10",
+    "checked": "2026-12-17",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Energy Vault",
     "reason": "market cap below minimum"
@@ -5726,6 +5766,14 @@
     "liquid": false,
     "name": "Once Upon a Farm",
     "reason": "market cap below minimum"
+  },
+  "OKLO": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": true,
+    "name": "Oklo",
+    "reason": "ok"
   },
   "OKTA": {
     "checked": "2026-12-02",
@@ -6170,7 +6218,7 @@
   "POST": {
     "checked": "2026-12-11",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "Post Holdings",
     "reason": "ok"
@@ -7096,9 +7144,9 @@
     "reason": "market cap below minimum"
   },
   "SMR": {
-    "checked": "2026-11-18",
+    "checked": "2026-12-17",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "NuScale Power",
     "reason": "market cap below minimum"
@@ -7294,6 +7342,14 @@
     "liquid": false,
     "name": "Strategic Education",
     "reason": "market cap below minimum"
+  },
+  "STRL": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": true,
+    "name": "Sterling Infrastructure",
+    "reason": "ok"
   },
   "STX": {
     "checked": "2026-11-09",
@@ -7600,9 +7656,9 @@
     "reason": "ok"
   },
   "TSLA": {
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "liquid": true,
     "name": "Tesla",
     "reason": "watchlist"
@@ -7613,6 +7669,14 @@
     "last_seen": "2026-12-11",
     "liquid": true,
     "name": "Taiwan Semiconductor Manufacturing",
+    "reason": "ok"
+  },
+  "TSN": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": true,
+    "name": "Tyson Foods",
     "reason": "ok"
   },
   "TSQ": {
@@ -7783,6 +7847,14 @@
     "name": "University Bancorp",
     "reason": "market cap below minimum"
   },
+  "UNIT": {
+    "checked": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "liquid": false,
+    "name": "Uniti",
+    "reason": "market cap below minimum"
+  },
   "UNP": {
     "checked": "2026-11-19",
     "first_seen": "2026-11-19",
@@ -7794,7 +7866,7 @@
   "UNTC": {
     "checked": "2026-12-11",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-17",
     "liquid": false,
     "name": "Unit Corp",
     "reason": "market cap below minimum"
