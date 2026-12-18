@@ -9550,8 +9550,8 @@
       "ACN": {
         "n": 13,
         "pos": 0.923,
-        "score": 0.4156,
-        "total": 24
+        "score": 0.413,
+        "total": 22
       },
       "AFL": {
         "n": 0,
@@ -9566,41 +9566,46 @@
         "total": 2
       },
       "AMZN": {
-        "n": 21,
-        "pos": 0.238,
-        "score": -0.1307,
-        "src": "peers:NKE+TSLA",
-        "total": 13
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.0758,
+        "total": 11
       },
       "ANT": {
-        "n": 2,
+        "n": 5,
         "pos": 1.0,
-        "score": 0.2436,
-        "total": 17
-      },
-      "ASX": {
-        "n": 7,
-        "pos": 0.714,
-        "score": 0.0882,
-        "total": 7
-      },
-      "BA": {
-        "n": 1,
-        "pos": 0.0,
-        "score": -0.2913,
-        "total": 8
-      },
-      "BAC": {
-        "n": 6,
-        "pos": 0.833,
-        "score": 0.28,
+        "score": 0.3618,
         "total": 14
       },
+      "ASX": {
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.0795,
+        "total": 6
+      },
+      "BA": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.1581,
+        "total": 9
+      },
+      "BAC": {
+        "n": 8,
+        "pos": 0.875,
+        "score": 0.2841,
+        "total": 16
+      },
       "BB": {
-        "n": 15,
-        "pos": 0.867,
-        "score": 0.4221,
-        "total": 22
+        "n": 18,
+        "pos": 0.889,
+        "score": 0.4698,
+        "total": 24
+      },
+      "BE": {
+        "n": 7,
+        "pos": 1.0,
+        "score": 0.2315,
+        "total": 13
       },
       "BILL": {
         "n": 0,
@@ -9609,22 +9614,28 @@
         "total": 3
       },
       "DRI": {
-        "n": 14,
-        "pos": 0.786,
-        "score": 0.2852,
+        "n": 12,
+        "pos": 0.75,
+        "score": 0.2708,
         "total": 22
       },
+      "GIS": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.1582,
+        "total": 16
+      },
       "GOOGL": {
-        "n": 3,
-        "pos": 0.667,
-        "score": 0.1243,
-        "total": 12
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 11
       },
       "GPI": {
-        "n": 9,
+        "n": 7,
         "pos": 1.0,
-        "score": 0.4057,
-        "total": 12
+        "score": 0.4376,
+        "total": 13
       },
       "HOOD": {
         "n": 2,
@@ -9644,35 +9655,41 @@
         "score": 0.6341,
         "total": 2
       },
+      "JEF": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.6317,
+        "total": 5
+      },
       "JPM": {
-        "n": 8,
-        "pos": 0.375,
-        "score": -0.2865,
-        "total": 17
+        "n": 6,
+        "pos": 0.167,
+        "score": -0.4032,
+        "total": 14
       },
       "KMX": {
-        "n": 9,
+        "n": 10,
         "pos": 1.0,
-        "score": 0.3552,
-        "total": 20
+        "score": 0.3807,
+        "total": 19
       },
       "LLY": {
-        "n": 5,
-        "pos": 0.8,
-        "score": 0.6083,
-        "total": 9
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.5913,
+        "total": 7
       },
       "MU": {
-        "n": 3,
-        "pos": 0.667,
-        "score": 0.2468,
-        "total": 6
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.2583,
+        "total": 7
       },
       "NKE": {
-        "n": 13,
-        "pos": 0.154,
-        "score": -0.2963,
-        "total": 25
+        "n": 12,
+        "pos": 0.25,
+        "score": -0.2286,
+        "total": 24
       },
       "NUE": {
         "n": 2,
@@ -9681,22 +9698,28 @@
         "total": 4
       },
       "NVDA": {
-        "n": 8,
-        "pos": 0.75,
-        "score": 0.1926,
-        "total": 27
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.1137,
+        "total": 14
       },
       "NVO": {
-        "n": 33,
-        "pos": 0.97,
-        "score": 0.6374,
-        "total": 39
+        "n": 31,
+        "pos": 0.968,
+        "score": 0.6133,
+        "total": 38
       },
       "NWSA": {
-        "n": 4,
+        "n": 2,
         "pos": 0.5,
-        "score": 0.0756,
-        "total": 15
+        "score": 0.0823,
+        "total": 8
+      },
+      "ORCL": {
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.1469,
+        "total": 9
       },
       "OTEX": {
         "n": 4,
@@ -9704,35 +9727,47 @@
         "score": 0.008,
         "total": 6
       },
+      "PFE": {
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.5484,
+        "total": 15
+      },
       "POST": {
-        "n": 4,
-        "pos": 0.0,
-        "score": -0.4269,
-        "total": 7
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.0585,
+        "total": 6
       },
       "SCHW": {
         "n": 3,
         "pos": 0.0,
         "score": -0.7016,
-        "total": 4
+        "total": 5
+      },
+      "SKYD": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.2104,
+        "total": 8
       },
       "SLDE": {
-        "n": 10,
-        "pos": 0.4,
-        "score": 0.0497,
-        "total": 10
+        "n": 9,
+        "pos": 0.444,
+        "score": 0.1018,
+        "total": 9
       },
       "SNDK": {
         "n": 6,
-        "pos": 0.167,
-        "score": -0.195,
-        "total": 8
+        "pos": 0.5,
+        "score": 0.0343,
+        "total": 10
       },
       "SPCX": {
-        "n": 1,
+        "n": 2,
         "pos": 1.0,
         "score": 0.2913,
-        "total": 21
+        "total": 18
       },
       "TNL": {
         "n": 2,
@@ -9741,22 +9776,28 @@
         "total": 3
       },
       "TSLA": {
-        "n": 8,
-        "pos": 0.375,
-        "score": -0.2045,
-        "total": 18
+        "n": 7,
+        "pos": 0.429,
+        "score": -0.0983,
+        "total": 19
+      },
+      "UCB": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.664,
+        "total": 3
       },
       "UPS": {
         "n": 3,
         "pos": 0.667,
         "score": 0.2631,
-        "total": 12
+        "total": 11
       },
       "YMM": {
-        "n": 3,
-        "pos": 1.0,
-        "score": 0.76,
-        "total": 4
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0257,
+        "total": 5
       }
     }
   }
