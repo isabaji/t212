@@ -1,4 +1,4 @@
-# Bot report — 7 days to 2026-12-14
+# Bot report — 7 days to 2026-12-20
 
 ## Trades (last 7 days)
 
@@ -21,21 +21,21 @@
 
 ## News archive
 
-- 33 days archived (2026-10-27 → 2026-12-12), 5 in this period
-- buy-grade symbol-days this period: 32 (AVGO×3, AVAV×2, NWSA×2, CRCL×1, NVO×1, POST×1, RBLX×1, RDY×1)
-- sell-grade symbol-days this period: 9 (NVDA×2, ANT×1, COGT×1, LYFT×1, THO×1, LULU×1, TOL×1, GS×1)
-- latest day (2026-12-12): most negative NVDA -0.38, PFG -0.34, CAT -0.28; most positive JEF +0.60, LLY +0.58, AVGO +0.53
-- score sources this period: own 185, peers:AVGO+NVDA 2
+- 37 days archived (2026-10-27 → 2026-12-18), 4 in this period
+- buy-grade symbol-days this period: 40 (GPI×3, ORCL×3, NET×2, NVS×2, GRAL×2, HEI×2, LLY×2, KMX×2)
+- sell-grade symbol-days this period: 7 (PFG×2, BMY×1, CRM×1, NKE×1, JPM×1, SCHW×1)
+- latest day (2026-12-18): most negative SCHW -0.70, JPM -0.40, NKE -0.23; most positive NVO +0.61, LLY +0.59, PFE +0.55
+- score sources this period: own 190, peers:NKE+TSLA 1
 
 ## Discovered universe
 
-- 983 names seen all-time, 244 in this period, 128 eligible to trade
-- not eligible: market cap below minimum ×105, average dollar volume below minimum ×6, lookup failed: KeyError ×3, no market-cap/volume data ×2
-- newest: AFCG (Advanced Flower Capital, 2026-12-12), AGX (Argan, 2026-12-12), ASTR (Astra Space, 2026-12-12), AVD (American Vanguard, 2026-12-12), CAL (Caleres, 2026-12-12), CLDI (Calidi Biotherapeutics, 2026-12-12), FGL (Founder Group, 2026-12-12), FIZZ (National Beverage, 2026-12-12), ISRLF (Israel Acquisitions, 2026-12-12), KBH (KB Home, 2026-12-12)
+- 1063 names seen all-time, 243 in this period, 119 eligible to trade
+- not eligible: market cap below minimum ×104, average dollar volume below minimum ×14, lookup failed: KeyError ×4, no market-cap/volume data ×1, lookup failed: YFException ×1
+- newest: AMRX (Amneal Pharmaceuticals, 2026-12-18), BB (BlackBerry, 2026-12-18), DRI (Darden Restaurants, 2026-12-18), GEMI (Gemini Space Station, 2026-12-18), HSHP (Himalaya Shipping, 2026-12-18), ITUB (Itau Unibanco Holding, 2026-12-18), OGI (Organigram Global, 2026-12-18), SCHW (Charles Schwab, 2026-12-18), UCB (United Community Banks, 2026-12-18), WGO (Winnebago Industries, 2026-12-18)
 
 ## Earnings in the next 7 days
 
-- ORCL (2026-12-14), ABM (2026-12-16), ACN (2026-12-17), NKE (2026-12-17)
+- KBH (2026-12-22)
 
 ## Cycle log
 
