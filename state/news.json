@@ -9799,6 +9799,200 @@
         "score": 0.0257,
         "total": 5
       }
+    },
+    "2026-12-21": {
+      "ABBV": {
+        "n": 7,
+        "pos": 0.429,
+        "score": -0.2638,
+        "total": 14
+      },
+      "AMC": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 7
+      },
+      "AMZN": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.3453,
+        "total": 14
+      },
+      "ANT": {
+        "n": 7,
+        "pos": 0.286,
+        "score": -0.2033,
+        "total": 25
+      },
+      "APH": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.1088,
+        "total": 4
+      },
+      "BILL": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 3
+      },
+      "BLK": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.0546,
+        "total": 7
+      },
+      "BLSH": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.5628,
+        "total": 3
+      },
+      "BNPQY": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 5
+      },
+      "COF": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 6
+      },
+      "DD": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 6
+      },
+      "EAT": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.8617,
+        "total": 2
+      },
+      "EXE": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 3
+      },
+      "GOOGL": {
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.1137,
+        "total": 11
+      },
+      "GPI": {
+        "n": 14,
+        "pos": 0.571,
+        "score": 0.0402,
+        "total": 17
+      },
+      "JBL": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.7623,
+        "total": 3
+      },
+      "JEF": {
+        "n": 5,
+        "pos": 0.2,
+        "score": -0.3162,
+        "total": 6
+      },
+      "MDT": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.0545,
+        "total": 3
+      },
+      "MNDY": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0484,
+        "total": 18
+      },
+      "MRVL": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.4875,
+        "total": 6
+      },
+      "NKE": {
+        "n": 10,
+        "pos": 0.3,
+        "score": -0.3015,
+        "total": 17
+      },
+      "NVDA": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.6464,
+        "total": 16
+      },
+      "NVMI": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0554,
+        "total": 4
+      },
+      "NVO": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.3154,
+        "total": 8
+      },
+      "NWSA": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.4621,
+        "total": 8
+      },
+      "ORCL": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.1042,
+        "total": 9
+      },
+      "PFGC": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.6044,
+        "total": 3
+      },
+      "POR": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.1599,
+        "total": 5
+      },
+      "SPCX": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0495,
+        "total": 16
+      },
+      "TT": {
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.0918,
+        "total": 14
+      },
+      "VAC": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1564,
+        "total": 3
+      },
+      "VST": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.2701,
+        "total": 13
+      }
     }
   }
 }
