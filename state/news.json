@@ -9993,6 +9993,207 @@
         "score": 0.2701,
         "total": 13
       }
+    },
+    "2026-12-22": {
+      "ABBV": {
+        "n": 6,
+        "pos": 0.167,
+        "score": -0.442,
+        "total": 16
+      },
+      "ABEV": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0592,
+        "total": 1
+      },
+      "ADSK": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.5071,
+        "total": 4
+      },
+      "AMD": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.1004,
+        "total": 9
+      },
+      "AMZN": {
+        "n": 8,
+        "pos": 0.5,
+        "score": -0.0084,
+        "src": "peers:NKE+TSLA",
+        "total": 7
+      },
+      "ANT": {
+        "n": 5,
+        "pos": 0.6,
+        "score": -0.0888,
+        "total": 12
+      },
+      "APH": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.2268,
+        "total": 4
+      },
+      "AZN": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.1806,
+        "total": 13
+      },
+      "BB": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.2291,
+        "total": 8
+      },
+      "BCS": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.1926,
+        "total": 5
+      },
+      "BILL": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.2291,
+        "total": 9
+      },
+      "CAR": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.6309,
+        "total": 9
+      },
+      "CHKP": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.2754,
+        "total": 4
+      },
+      "EXE": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 3
+      },
+      "GILD": {
+        "n": 26,
+        "pos": 1.0,
+        "score": 0.6503,
+        "total": 32
+      },
+      "GOOGL": {
+        "n": 4,
+        "pos": 0.5,
+        "score": 0.0003,
+        "total": 8
+      },
+      "GPI": {
+        "n": 3,
+        "pos": 0.667,
+        "score": -0.0343,
+        "total": 11
+      },
+      "INFQ": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.3849,
+        "total": 6
+      },
+      "JEF": {
+        "n": 8,
+        "pos": 0.375,
+        "score": 0.0126,
+        "total": 8
+      },
+      "MRNA": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3519,
+        "total": 12
+      },
+      "MU": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.4876,
+        "total": 4
+      },
+      "NKE": {
+        "n": 5,
+        "pos": 0.4,
+        "score": -0.2265,
+        "total": 20
+      },
+      "NVDA": {
+        "n": 11,
+        "pos": 0.0,
+        "score": -0.5724,
+        "total": 26
+      },
+      "NWSA": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.7163,
+        "total": 6
+      },
+      "OPCH": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.8617,
+        "total": 6
+      },
+      "PAYX": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.4141,
+        "total": 12
+      },
+      "SLDE": {
+        "n": 5,
+        "pos": 0.2,
+        "score": -0.1088,
+        "total": 6
+      },
+      "SN": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.4621,
+        "total": 3
+      },
+      "SPCX": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0592,
+        "total": 13
+      },
+      "TAK": {
+        "n": 7,
+        "pos": 1.0,
+        "score": 0.7504,
+        "total": 10
+      },
+      "TRGP": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 2
+      },
+      "TSLA": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.3329,
+        "total": 12
+      },
+      "VST": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2285,
+        "total": 8
+      }
     }
   }
 }
