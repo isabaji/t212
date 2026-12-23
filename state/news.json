@@ -10271,6 +10271,250 @@
         "score": 0.2913,
         "total": 4
       }
+    },
+    "2026-12-23": {
+      "AAL": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0445,
+        "total": 4
+      },
+      "AAPL": {
+        "n": 7,
+        "pos": 0.571,
+        "score": 0.1676,
+        "src": "peers:AVGO+NVDA",
+        "total": 10
+      },
+      "AMAT": {
+        "n": 4,
+        "pos": 0.0,
+        "score": -0.2566,
+        "total": 9
+      },
+      "AMZN": {
+        "n": 19,
+        "pos": 0.526,
+        "score": 0.0208,
+        "src": "peers:NKE+TSLA",
+        "total": 9
+      },
+      "ANT": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.4078,
+        "total": 15
+      },
+      "AVGO": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.788,
+        "total": 9
+      },
+      "BA": {
+        "n": 4,
+        "pos": 0.5,
+        "score": -0.0228,
+        "total": 9
+      },
+      "BILL": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0019,
+        "total": 7
+      },
+      "CAR": {
+        "n": 7,
+        "pos": 1.0,
+        "score": 0.6184,
+        "total": 7
+      },
+      "CB": {
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.112,
+        "total": 5
+      },
+      "CVX": {
+        "n": 6,
+        "pos": 0.833,
+        "score": 0.1307,
+        "total": 11
+      },
+      "DELL": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.1504,
+        "total": 11
+      },
+      "DIS": {
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.1939,
+        "total": 14
+      },
+      "FCPT": {
+        "n": 4,
+        "pos": 0.25,
+        "score": -0.3175,
+        "total": 7
+      },
+      "FOUR": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2785,
+        "total": 5
+      },
+      "GILD": {
+        "n": 19,
+        "pos": 1.0,
+        "score": 0.618,
+        "total": 28
+      },
+      "GPI": {
+        "n": 7,
+        "pos": 1.0,
+        "score": 0.5019,
+        "total": 13
+      },
+      "HIG": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0922,
+        "total": 4
+      },
+      "INFQ": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.4025,
+        "total": 4
+      },
+      "KBH": {
+        "n": 12,
+        "pos": 0.167,
+        "score": -0.4563,
+        "total": 23
+      },
+      "LNG": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3409,
+        "total": 6
+      },
+      "MAC": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 5
+      },
+      "META": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.3423,
+        "total": 12
+      },
+      "MOD": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.4585,
+        "total": 2
+      },
+      "MRNA": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.3805,
+        "total": 12
+      },
+      "NKE": {
+        "n": 7,
+        "pos": 0.286,
+        "score": -0.1396,
+        "total": 21
+      },
+      "NOW": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.2652,
+        "total": 7
+      },
+      "NVDA": {
+        "n": 3,
+        "pos": 0.0,
+        "score": -0.2686,
+        "total": 15
+      },
+      "NVO": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0981,
+        "total": 7
+      },
+      "NWSA": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3655,
+        "total": 10
+      },
+      "PAYX": {
+        "n": 10,
+        "pos": 1.0,
+        "score": 0.3694,
+        "total": 19
+      },
+      "SN": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.067,
+        "total": 7
+      },
+      "SPCX": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.5117,
+        "total": 15
+      },
+      "SYK": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "TSLA": {
+        "n": 12,
+        "pos": 0.667,
+        "score": 0.1474,
+        "total": 20
+      },
+      "UBER": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.216,
+        "total": 13
+      },
+      "V": {
+        "n": 5,
+        "pos": 0.6,
+        "score": 0.0576,
+        "total": 11
+      },
+      "VTRS": {
+        "n": 11,
+        "pos": 1.0,
+        "score": 0.7353,
+        "total": 12
+      },
+      "WSE": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.4555,
+        "total": 4
+      },
+      "XOM": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.2009,
+        "total": 9
+      }
     }
   }
 }
