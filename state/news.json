@@ -10020,17 +10020,16 @@
         "total": 9
       },
       "AMZN": {
-        "n": 8,
-        "pos": 0.5,
-        "score": -0.0084,
-        "src": "peers:NKE+TSLA",
-        "total": 7
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0417,
+        "total": 9
       },
       "ANT": {
-        "n": 5,
-        "pos": 0.6,
-        "score": -0.0888,
-        "total": 12
+        "n": 8,
+        "pos": 0.625,
+        "score": 0.1919,
+        "total": 13
       },
       "APH": {
         "n": 3,
@@ -10039,10 +10038,10 @@
         "total": 4
       },
       "AZN": {
-        "n": 7,
-        "pos": 0.857,
-        "score": 0.1806,
-        "total": 13
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.2456,
+        "total": 14
       },
       "BB": {
         "n": 6,
@@ -10057,22 +10056,40 @@
         "total": 5
       },
       "BILL": {
-        "n": 3,
-        "pos": 0.333,
-        "score": -0.2291,
-        "total": 9
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 6
       },
       "CAR": {
-        "n": 6,
+        "n": 9,
         "pos": 1.0,
-        "score": 0.6309,
-        "total": 9
+        "score": 0.5758,
+        "total": 12
       },
       "CHKP": {
-        "n": 3,
-        "pos": 0.667,
-        "score": 0.2754,
-        "total": 4
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.8005,
+        "total": 2
+      },
+      "CNI": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "DELL": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.214,
+        "total": 11
+      },
+      "DRI": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.4918,
+        "total": 7
       },
       "EXE": {
         "n": 2,
@@ -10081,10 +10098,10 @@
         "total": 3
       },
       "GILD": {
-        "n": 26,
+        "n": 29,
         "pos": 1.0,
-        "score": 0.6503,
-        "total": 32
+        "score": 0.6538,
+        "total": 37
       },
       "GOOGL": {
         "n": 4,
@@ -10093,28 +10110,64 @@
         "total": 8
       },
       "GPI": {
-        "n": 3,
-        "pos": 0.667,
-        "score": -0.0343,
-        "total": 11
-      },
-      "INFQ": {
-        "n": 6,
-        "pos": 1.0,
-        "score": 0.3849,
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.7616,
         "total": 6
       },
+      "HLN": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.789,
+        "total": 3
+      },
+      "INFQ": {
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.253,
+        "total": 7
+      },
       "JEF": {
-        "n": 8,
-        "pos": 0.375,
-        "score": 0.0126,
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.1949,
+        "total": 10
+      },
+      "KBH": {
+        "n": 12,
+        "pos": 0.083,
+        "score": -0.4966,
+        "total": 22
+      },
+      "LEGN": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.3974,
+        "total": 5
+      },
+      "LSEGY": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.2496,
+        "total": 3
+      },
+      "META": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0397,
         "total": 8
       },
-      "MRNA": {
-        "n": 4,
+      "MNDY": {
+        "n": 1,
         "pos": 1.0,
-        "score": 0.3519,
-        "total": 12
+        "score": 0.2913,
+        "total": 2
+      },
+      "MRNA": {
+        "n": 6,
+        "pos": 0.833,
+        "score": 0.1124,
+        "total": 14
       },
       "MU": {
         "n": 4,
@@ -10123,34 +10176,40 @@
         "total": 4
       },
       "NKE": {
-        "n": 5,
-        "pos": 0.4,
-        "score": -0.2265,
-        "total": 20
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.1188,
+        "total": 18
       },
       "NVDA": {
-        "n": 11,
-        "pos": 0.0,
-        "score": -0.5724,
-        "total": 26
+        "n": 8,
+        "pos": 0.25,
+        "score": -0.2141,
+        "total": 14
       },
       "NWSA": {
         "n": 1,
         "pos": 1.0,
         "score": 0.7163,
-        "total": 6
+        "total": 5
       },
       "OPCH": {
         "n": 1,
         "pos": 1.0,
         "score": 0.8617,
-        "total": 6
+        "total": 2
       },
       "PAYX": {
-        "n": 5,
+        "n": 8,
         "pos": 1.0,
-        "score": 0.4141,
-        "total": 12
+        "score": 0.4706,
+        "total": 15
+      },
+      "PLTR": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 13
       },
       "SLDE": {
         "n": 5,
@@ -10164,17 +10223,23 @@
         "score": -0.4621,
         "total": 3
       },
-      "SPCX": {
-        "n": 1,
+      "SNY": {
+        "n": 5,
         "pos": 1.0,
-        "score": 0.0592,
-        "total": 13
+        "score": 0.7296,
+        "total": 5
+      },
+      "SPCX": {
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.1303,
+        "total": 18
       },
       "TAK": {
-        "n": 7,
+        "n": 6,
         "pos": 1.0,
-        "score": 0.7504,
-        "total": 10
+        "score": 0.7894,
+        "total": 9
       },
       "TRGP": {
         "n": 1,
@@ -10193,6 +10258,18 @@
         "pos": 1.0,
         "score": 0.2285,
         "total": 8
+      },
+      "VTRS": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.5887,
+        "total": 4
+      },
+      "YMM": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 4
       }
     }
   }
