@@ -1,6 +1,10 @@
 {
   "closed": {},
-  "positions": {},
+  "positions": {
+    "ANT_US_EQ": {
+      "entered": "2026-12-24"
+    }
+  },
   "scores": {
     "2026-10-27": {
       "AAP": {
@@ -10561,6 +10565,188 @@
         "pos": 1.0,
         "score": 0.2009,
         "total": 9
+      }
+    },
+    "2026-12-24": {
+      "ABVX": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.5045,
+        "total": 4
+      },
+      "AEM": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 2
+      },
+      "AMZN": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.0854,
+        "total": 11
+      },
+      "ANT": {
+        "n": 7,
+        "pos": 1.0,
+        "score": 0.4474,
+        "total": 12
+      },
+      "ASX": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2149,
+        "total": 2
+      },
+      "ATEN": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.6917,
+        "total": 2
+      },
+      "BILL": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 9
+      },
+      "BMNR": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 7
+      },
+      "BYD": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "CNI": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.4621,
+        "total": 2
+      },
+      "DECK": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 1
+      },
+      "DELL": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.2211,
+        "total": 9
+      },
+      "FCPT": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 3
+      },
+      "FICO": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 3
+      },
+      "GPI": {
+        "n": 6,
+        "pos": 0.333,
+        "score": -0.2162,
+        "total": 10
+      },
+      "GS": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 10
+      },
+      "HPE": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2401,
+        "total": 8
+      },
+      "IOT": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.537,
+        "total": 2
+      },
+      "IR": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.6044,
+        "total": 1
+      },
+      "IRM": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 3
+      },
+      "IRON": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.7163,
+        "total": 5
+      },
+      "LII": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 2
+      },
+      "LNG": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "LPG": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.2466,
+        "total": 3
+      },
+      "META": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0404,
+        "total": 7
+      },
+      "NVDA": {
+        "n": 5,
+        "pos": 0.6,
+        "score": -0.1186,
+        "total": 15
+      },
+      "OPCH": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 6
+      },
+      "OTEX": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 4
+      },
+      "SPCX": {
+        "n": 6,
+        "pos": 0.667,
+        "score": 0.1734,
+        "total": 21
+      },
+      "TSLA": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.5798,
+        "total": 16
       }
     }
   }
