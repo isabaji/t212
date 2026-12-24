@@ -1,10 +1,6 @@
 {
   "closed": {},
-  "positions": {
-    "ANT_US_EQ": {
-      "entered": "2026-12-24"
-    }
-  },
+  "positions": {},
   "scores": {
     "2026-10-27": {
       "AAP": {
@@ -10568,17 +10564,35 @@
       }
     },
     "2026-12-24": {
+      "AAP": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.8337,
+        "total": 3
+      },
+      "ABCB": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0592,
+        "total": 1
+      },
       "ABVX": {
         "n": 2,
         "pos": 1.0,
         "score": 0.5045,
         "total": 4
       },
-      "AEM": {
-        "n": 2,
+      "ADC": {
+        "n": 1,
         "pos": 1.0,
         "score": 0.1974,
-        "total": 2
+        "total": 1
+      },
+      "AEM": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 1
       },
       "AMZN": {
         "n": 2,
@@ -10587,10 +10601,10 @@
         "total": 11
       },
       "ANT": {
-        "n": 7,
-        "pos": 1.0,
-        "score": 0.4474,
-        "total": 12
+        "n": 8,
+        "pos": 0.875,
+        "score": 0.2352,
+        "total": 14
       },
       "ASX": {
         "n": 1,
@@ -10604,11 +10618,35 @@
         "score": 0.6917,
         "total": 2
       },
-      "BILL": {
+      "AVGO": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.4779,
+        "total": 10
+      },
+      "AXS": {
         "n": 1,
+        "pos": 1.0,
+        "score": 0.6044,
+        "total": 1
+      },
+      "BB": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 3
+      },
+      "BILL": {
+        "n": 2,
         "pos": 0.0,
-        "score": -0.2913,
-        "total": 9
+        "score": -0.4302,
+        "total": 6
+      },
+      "BLSH": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.4621,
+        "total": 2
       },
       "BMNR": {
         "n": 1,
@@ -10622,11 +10660,35 @@
         "score": 0.0,
         "total": 2
       },
+      "CAT": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.6026,
+        "total": 9
+      },
+      "CDP": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 1
+      },
       "CNI": {
         "n": 1,
         "pos": 1.0,
         "score": 0.4621,
         "total": 2
+      },
+      "CXW": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 3
+      },
+      "DE": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.1125,
+        "total": 5
       },
       "DECK": {
         "n": 1,
@@ -10635,10 +10697,10 @@
         "total": 1
       },
       "DELL": {
-        "n": 4,
+        "n": 5,
         "pos": 1.0,
-        "score": 0.2211,
-        "total": 9
+        "score": 0.1802,
+        "total": 10
       },
       "FCPT": {
         "n": 1,
@@ -10655,8 +10717,8 @@
       "GPI": {
         "n": 6,
         "pos": 0.333,
-        "score": -0.2162,
-        "total": 10
+        "score": -0.198,
+        "total": 9
       },
       "GS": {
         "n": 0,
@@ -10695,16 +10757,16 @@
         "total": 5
       },
       "LII": {
-        "n": 1,
+        "n": 2,
         "pos": 1.0,
         "score": 0.1974,
-        "total": 2
+        "total": 3
       },
       "LNG": {
         "n": 0,
         "pos": 0.0,
         "score": 0.0,
-        "total": 3
+        "total": 4
       },
       "LPG": {
         "n": 2,
@@ -10718,28 +10780,40 @@
         "score": 0.0404,
         "total": 7
       },
-      "NVDA": {
-        "n": 5,
-        "pos": 0.6,
-        "score": -0.1186,
+      "MRNA": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.2581,
         "total": 15
+      },
+      "NVDA": {
+        "n": 7,
+        "pos": 0.571,
+        "score": -0.0499,
+        "total": 14
+      },
+      "NWSA": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
       },
       "OPCH": {
         "n": 1,
         "pos": 1.0,
         "score": 0.1974,
-        "total": 6
+        "total": 7
       },
       "OTEX": {
-        "n": 0,
-        "pos": 0.0,
-        "score": 0.0,
-        "total": 4
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.9217,
+        "total": 7
       },
       "SPCX": {
-        "n": 6,
-        "pos": 0.667,
-        "score": 0.1734,
+        "n": 7,
+        "pos": 0.857,
+        "score": 0.2927,
         "total": 21
       },
       "TSLA": {
@@ -10747,6 +10821,12 @@
         "pos": 1.0,
         "score": 0.5798,
         "total": 16
+      },
+      "YMM": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.6044,
+        "total": 3
       }
     }
   }
