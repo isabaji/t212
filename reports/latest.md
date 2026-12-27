@@ -1,4 +1,4 @@
-# Bot report — 7 days to 2026-12-20
+# Bot report — 7 days to 2026-12-27
 
 ## Trades (last 7 days)
 
@@ -21,21 +21,21 @@
 
 ## News archive
 
-- 37 days archived (2026-10-27 → 2026-12-18), 4 in this period
-- buy-grade symbol-days this period: 40 (GPI×3, ORCL×3, NET×2, NVS×2, GRAL×2, HEI×2, LLY×2, KMX×2)
-- sell-grade symbol-days this period: 7 (PFG×2, BMY×1, CRM×1, NKE×1, JPM×1, SCHW×1)
-- latest day (2026-12-18): most negative SCHW -0.70, JPM -0.40, NKE -0.23; most positive NVO +0.61, LLY +0.59, PFE +0.55
-- score sources this period: own 190, peers:NKE+TSLA 1
+- 42 days archived (2026-10-27 → 2026-12-25), 5 in this period
+- buy-grade symbol-days this period: 23 (BLSH×2, CAR×2, GILD×2, PAYX×2, VTRS×2, DRI×1, LEGN×1, MU×1)
+- sell-grade symbol-days this period: 4 (KBH×2, ABBV×1, INFQ×1)
+- latest day (2026-12-25): most negative BA -0.26, ANT -0.15, DELL +0.08; most positive GPI +0.46, JEF +0.44, TSLA +0.26
+- score sources this period: own 226, peers:AVGO+NVDA 1
 
 ## Discovered universe
 
-- 1063 names seen all-time, 243 in this period, 119 eligible to trade
-- not eligible: market cap below minimum ×104, average dollar volume below minimum ×14, lookup failed: KeyError ×4, no market-cap/volume data ×1, lookup failed: YFException ×1
-- newest: AMRX (Amneal Pharmaceuticals, 2026-12-18), BB (BlackBerry, 2026-12-18), DRI (Darden Restaurants, 2026-12-18), GEMI (Gemini Space Station, 2026-12-18), HSHP (Himalaya Shipping, 2026-12-18), ITUB (Itau Unibanco Holding, 2026-12-18), OGI (Organigram Global, 2026-12-18), SCHW (Charles Schwab, 2026-12-18), UCB (United Community Banks, 2026-12-18), WGO (Winnebago Industries, 2026-12-18)
+- 1157 names seen all-time, 294 in this period, 139 eligible to trade
+- not eligible: market cap below minimum ×130, average dollar volume below minimum ×16, lookup failed: KeyError ×8, no market-cap/volume data ×1
+- newest: ADIG (ADI Global Distribution, 2026-12-25), AMLX (Amylyx Pharmaceuticals, 2026-12-25), AU (AngloGold Ashanti, 2026-12-25), BNL (Broadstone Net Lease, 2026-12-25), BRTHY (Brother Industries, 2026-12-25), CIM (Chimera Investment, 2026-12-25), CMBT (CMB Tech, 2026-12-25), DFLI (Dragonfly Energy, 2026-12-25), DNK (Phoenix Tree, 2026-12-25), EFX (Equifax, 2026-12-25)
 
 ## Earnings in the next 7 days
 
-- KBH (2026-12-22)
+- none on the watchlist
 
 ## Cycle log
 
