@@ -11354,6 +11354,242 @@
         "score": -0.02,
         "total": 3
       }
+    },
+    "2026-12-29": {
+      "AAL": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.1611,
+        "total": 4
+      },
+      "AAPL": {
+        "n": 5,
+        "pos": 1.0,
+        "score": 0.1836,
+        "total": 11
+      },
+      "ABEV": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "ADC": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 2
+      },
+      "ANT": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.201,
+        "total": 10
+      },
+      "ASX": {
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.3406,
+        "total": 6
+      },
+      "BBD": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "CMBT": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "CNI": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 4
+      },
+      "DIS": {
+        "n": 4,
+        "pos": 0.25,
+        "score": -0.1469,
+        "total": 17
+      },
+      "DK": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 5
+      },
+      "DLTR": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 7
+      },
+      "EQH": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "FLEX": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 4
+      },
+      "FRO": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "GOOGL": {
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.3768,
+        "total": 10
+      },
+      "GPI": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 8
+      },
+      "INSW": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.3799,
+        "total": 3
+      },
+      "IONQ": {
+        "n": 9,
+        "pos": 0.889,
+        "score": 0.1896,
+        "total": 19
+      },
+      "JMKE": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.1133,
+        "total": 5
+      },
+      "MRNA": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.4427,
+        "total": 17
+      },
+      "MSFT": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.0592,
+        "total": 6
+      },
+      "NVDA": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.1882,
+        "total": 14
+      },
+      "NWSA": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 7
+      },
+      "OPCH": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 6
+      },
+      "PARR": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 3
+      },
+      "PBF": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 4
+      },
+      "RGTI": {
+        "n": 10,
+        "pos": 0.9,
+        "score": 0.2942,
+        "total": 12
+      },
+      "S": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "SBUX": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 6
+      },
+      "SLDE": {
+        "n": 6,
+        "pos": 0.167,
+        "score": -0.1754,
+        "total": 6
+      },
+      "SPCX": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0861,
+        "total": 16
+      },
+      "SQM": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.2231,
+        "total": 2
+      },
+      "STLA": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 4
+      },
+      "TSLA": {
+        "n": 8,
+        "pos": 0.25,
+        "score": -0.1635,
+        "total": 20
+      },
+      "TTD": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 6
+      },
+      "VNO": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1974,
+        "total": 2
+      },
+      "VSXY": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.0874,
+        "total": 2
+      },
+      "YOU": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2833,
+        "total": 5
+      }
     }
   }
 }
