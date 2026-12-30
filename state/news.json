@@ -11380,23 +11380,59 @@
         "score": 0.1974,
         "total": 2
       },
+      "AMZN": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 4
+      },
       "ANT": {
         "n": 3,
         "pos": 0.333,
-        "score": -0.201,
+        "score": -0.1517,
         "total": 10
       },
       "ASX": {
-        "n": 6,
+        "n": 5,
         "pos": 1.0,
-        "score": 0.3406,
-        "total": 6
+        "score": 0.2976,
+        "total": 5
+      },
+      "BA": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0727,
+        "total": 10
       },
       "BBD": {
         "n": 0,
         "pos": 0.0,
         "score": 0.0,
         "total": 3
+      },
+      "BCO": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "BILL": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "BLSH": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.5345,
+        "total": 3
+      },
+      "BMNR": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 5
       },
       "CMBT": {
         "n": 0,
@@ -11409,6 +11445,24 @@
         "pos": 0.0,
         "score": -0.2913,
         "total": 4
+      },
+      "COIN": {
+        "n": 5,
+        "pos": 0.2,
+        "score": -0.404,
+        "total": 14
+      },
+      "CRM": {
+        "n": 5,
+        "pos": 0.6,
+        "score": 0.2244,
+        "total": 11
+      },
+      "CUBI": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
       },
       "DIS": {
         "n": 4,
@@ -11446,17 +11500,29 @@
         "score": 0.0,
         "total": 2
       },
+      "FTNT": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
       "GOOGL": {
-        "n": 3,
-        "pos": 0.333,
-        "score": -0.3768,
-        "total": 10
+        "n": 8,
+        "pos": 0.0,
+        "score": -0.5758,
+        "total": 15
       },
       "GPI": {
-        "n": 1,
+        "n": 2,
         "pos": 1.0,
         "score": 0.2913,
-        "total": 8
+        "total": 5
+      },
+      "HOOD": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.664,
+        "total": 7
       },
       "INSW": {
         "n": 1,
@@ -11465,10 +11531,10 @@
         "total": 3
       },
       "IONQ": {
-        "n": 9,
-        "pos": 0.889,
-        "score": 0.1896,
-        "total": 19
+        "n": 6,
+        "pos": 1.0,
+        "score": 0.3322,
+        "total": 14
       },
       "JMKE": {
         "n": 3,
@@ -11476,11 +11542,35 @@
         "score": 0.1133,
         "total": 5
       },
-      "MRNA": {
-        "n": 4,
+      "LBTYA": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "LECO": {
+        "n": 1,
         "pos": 1.0,
-        "score": 0.4427,
-        "total": 17
+        "score": 0.1974,
+        "total": 1
+      },
+      "LNG": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.6044,
+        "total": 3
+      },
+      "MIAX": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.664,
+        "total": 2
+      },
+      "MRNA": {
+        "n": 3,
+        "pos": 1.0,
+        "score": 0.4599,
+        "total": 16
       },
       "MSFT": {
         "n": 1,
@@ -11489,22 +11579,28 @@
         "total": 6
       },
       "NVDA": {
-        "n": 2,
-        "pos": 0.5,
-        "score": -0.1882,
-        "total": 14
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.3784,
+        "total": 15
       },
       "NWSA": {
         "n": 0,
         "pos": 0.0,
         "score": 0.0,
-        "total": 7
+        "total": 3
+      },
+      "ONTO": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.1143,
+        "total": 3
       },
       "OPCH": {
         "n": 1,
         "pos": 1.0,
         "score": 0.1974,
-        "total": 6
+        "total": 2
       },
       "PARR": {
         "n": 1,
@@ -11531,22 +11627,28 @@
         "total": 3
       },
       "SBUX": {
-        "n": 2,
-        "pos": 1.0,
-        "score": 0.2913,
-        "total": 6
+        "n": 5,
+        "pos": 0.8,
+        "score": 0.0574,
+        "total": 9
       },
       "SLDE": {
-        "n": 6,
-        "pos": 0.167,
-        "score": -0.1754,
-        "total": 6
+        "n": 3,
+        "pos": 0.0,
+        "score": -0.2648,
+        "total": 3
+      },
+      "SMTC": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.6044,
+        "total": 2
       },
       "SPCX": {
-        "n": 2,
-        "pos": 0.5,
-        "score": 0.0861,
-        "total": 16
+        "n": 3,
+        "pos": 0.333,
+        "score": -0.2092,
+        "total": 17
       },
       "SQM": {
         "n": 2,
@@ -11561,10 +11663,10 @@
         "total": 4
       },
       "TSLA": {
-        "n": 8,
-        "pos": 0.25,
-        "score": -0.1635,
-        "total": 20
+        "n": 6,
+        "pos": 0.167,
+        "score": -0.172,
+        "total": 21
       },
       "TTD": {
         "n": 0,
@@ -11583,6 +11685,12 @@
         "pos": 1.0,
         "score": 0.0874,
         "total": 2
+      },
+      "YMM": {
+        "n": 2,
+        "pos": 0.5,
+        "score": -0.1623,
+        "total": 3
       },
       "YOU": {
         "n": 2,
