@@ -11698,6 +11698,200 @@
         "score": 0.2833,
         "total": 5
       }
+    },
+    "2026-12-30": {
+      "AAPL": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0136,
+        "total": 11
+      },
+      "ALRM": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 2
+      },
+      "AMZN": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2345,
+        "total": 12
+      },
+      "ANT": {
+        "n": 5,
+        "pos": 0.2,
+        "score": -0.1181,
+        "total": 19
+      },
+      "AVGO": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.2898,
+        "total": 9
+      },
+      "AVPT": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 1
+      },
+      "AZN": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.7163,
+        "total": 1
+      },
+      "BB": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.4045,
+        "total": 4
+      },
+      "CTVA": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.8005,
+        "total": 2
+      },
+      "FIGS": {
+        "n": 0,
+        "pos": 0.0,
+        "score": 0.0,
+        "total": 3
+      },
+      "GOOGL": {
+        "n": 4,
+        "pos": 0.25,
+        "score": -0.1437,
+        "total": 8
+      },
+      "GPI": {
+        "n": 4,
+        "pos": 0.5,
+        "score": 0.0248,
+        "total": 4
+      },
+      "IONQ": {
+        "n": 4,
+        "pos": 1.0,
+        "score": 0.3162,
+        "total": 14
+      },
+      "KMX": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.0733,
+        "total": 6
+      },
+      "M": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.1478,
+        "total": 2
+      },
+      "MSTR": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.1492,
+        "total": 8
+      },
+      "NVDA": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.3799,
+        "total": 10
+      },
+      "NWSA": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.6315,
+        "total": 9
+      },
+      "OKTA": {
+        "n": 3,
+        "pos": 0.667,
+        "score": 0.0654,
+        "total": 9
+      },
+      "PSX": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.2913,
+        "total": 5
+      },
+      "RBRK": {
+        "n": 2,
+        "pos": 0.5,
+        "score": 0.0895,
+        "total": 7
+      },
+      "S": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.3799,
+        "total": 3
+      },
+      "SKYD": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.0592,
+        "total": 4
+      },
+      "SLDE": {
+        "n": 4,
+        "pos": 0.0,
+        "score": -0.11,
+        "total": 4
+      },
+      "SPCX": {
+        "n": 7,
+        "pos": 0.286,
+        "score": -0.0793,
+        "total": 20
+      },
+      "STLA": {
+        "n": 1,
+        "pos": 0.0,
+        "score": -0.2913,
+        "total": 12
+      },
+      "TSLA": {
+        "n": 5,
+        "pos": 0.4,
+        "score": 0.0111,
+        "total": 22
+      },
+      "UBER": {
+        "n": 4,
+        "pos": 0.75,
+        "score": 0.0971,
+        "total": 8
+      },
+      "ULTA": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1611,
+        "total": 3
+      },
+      "VLO": {
+        "n": 2,
+        "pos": 1.0,
+        "score": 0.2129,
+        "total": 6
+      },
+      "WT": {
+        "n": 1,
+        "pos": 1.0,
+        "score": 0.1386,
+        "total": 2
+      },
+      "YMM": {
+        "n": 2,
+        "pos": 0.0,
+        "score": -0.629,
+        "total": 5
+      }
     }
   }
 }
