@@ -120,9 +120,9 @@
     "reason": "market cap below minimum"
   },
   "ABT": {
-    "checked": "2026-12-11",
+    "checked": "2026-12-30",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Abbott Laboratories",
     "reason": "ok"
@@ -1360,9 +1360,9 @@
     "reason": "ok"
   },
   "BA": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Boeing",
     "reason": "watchlist"
@@ -1376,9 +1376,9 @@
     "reason": "ok"
   },
   "BAC": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-30",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Bank of America",
     "reason": "watchlist"
@@ -1586,7 +1586,7 @@
   "BETR": {
     "checked": "2026-12-29",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Better Home & Finance Holding",
     "reason": "market cap below minimum"
@@ -2362,7 +2362,7 @@
   "CHGA": {
     "checked": "2026-12-24",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Change Agents",
     "reason": "market cap below minimum"
@@ -2626,7 +2626,7 @@
   "CNI": {
     "checked": "2026-12-29",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Canadian National Railway",
     "reason": "ok"
@@ -2680,9 +2680,9 @@
     "reason": "ok"
   },
   "COGT": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-30",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Cogent Biosciences",
     "reason": "ok"
@@ -2904,9 +2904,9 @@
     "reason": "market cap below minimum"
   },
   "CRWD": {
-    "checked": "2026-12-07",
+    "checked": "2026-12-30",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Crowdstrike",
     "reason": "ok"
@@ -3792,9 +3792,9 @@
     "reason": "ok"
   },
   "FCUV": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-30",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Focus Universal",
     "reason": "market cap below minimum"
@@ -4098,7 +4098,7 @@
   "FVN": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Future Vision II Acquisition Corp",
     "reason": "market cap below minimum"
@@ -4874,7 +4874,7 @@
   "III": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Information Services",
     "reason": "market cap below minimum"
@@ -6010,7 +6010,7 @@
   "MITQ": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Moving Image Technologies",
     "reason": "market cap below minimum"
@@ -6527,6 +6527,14 @@
     "name": "NET Power",
     "reason": "market cap below minimum"
   },
+  "NRG": {
+    "checked": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "liquid": true,
+    "name": "NRG Energy",
+    "reason": "ok"
+  },
   "NRGV": {
     "checked": "2026-12-17",
     "first_seen": "2026-11-10",
@@ -6834,7 +6842,7 @@
   "OPCH": {
     "checked": "2026-12-29",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Option Care Health",
     "reason": "ok"
@@ -6866,7 +6874,7 @@
   "ORCL": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Oracle",
     "reason": "ok"
@@ -7200,9 +7208,9 @@
     "reason": "ok"
   },
   "PLTR": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-30",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "liquid": true,
     "name": "Palantir",
     "reason": "ok"
@@ -7328,9 +7336,9 @@
     "reason": "average dollar volume below minimum"
   },
   "PRTH": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-30",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Priority Technology",
     "reason": "market cap below minimum"
@@ -8266,7 +8274,7 @@
   "SNFCA": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "liquid": false,
     "name": "Security National Financial",
     "reason": "market cap below minimum"
@@ -8533,6 +8541,14 @@
     "last_seen": "2026-12-22",
     "liquid": true,
     "name": "Takeda Pharmaceutical",
+    "reason": "ok"
+  },
+  "TALO": {
+    "checked": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "liquid": true,
+    "name": "Talos Energy",
     "reason": "ok"
   },
   "TAYD": {
@@ -9005,6 +9021,14 @@
     "last_seen": "2026-11-25",
     "liquid": true,
     "name": "Urban Outfitters",
+    "reason": "ok"
+  },
+  "USAR": {
+    "checked": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "liquid": true,
+    "name": "USA Rare Earth",
     "reason": "ok"
   },
   "UTI": {
