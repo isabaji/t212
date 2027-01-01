@@ -8,9 +8,9 @@
     "reason": "ok"
   },
   "AADX": {
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-25",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Applied Aerospace & Defense",
     "reason": "market cap below minimum"
@@ -114,7 +114,7 @@
   "ABR": {
     "checked": "2026-12-31",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Arbor Realty Trust",
     "reason": "market cap below minimum"
@@ -810,7 +810,7 @@
   "AMOD": {
     "checked": "2026-12-28",
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Alpha Modus Holdings",
     "reason": "market cap below minimum"
@@ -904,9 +904,9 @@
     "reason": "market cap below minimum"
   },
   "ANET": {
-    "checked": "2026-12-12",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-12",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Arista Networks",
     "reason": "ok"
@@ -938,7 +938,7 @@
   "ANT": {
     "checked": "2026-12-28",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Anthropic",
     "reason": "ok"
@@ -1479,6 +1479,14 @@
     "name": "BlackBerry",
     "reason": "ok"
   },
+  "BBAI": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": false,
+    "name": "BigBear.ai",
+    "reason": "market cap below minimum"
+  },
   "BBD": {
     "checked": "2026-12-29",
     "first_seen": "2026-12-29",
@@ -1530,7 +1538,7 @@
   "BCAL": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "California BanCorp",
     "reason": "market cap below minimum"
@@ -1610,7 +1618,7 @@
   "BETR": {
     "checked": "2026-12-29",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Better Home & Finance Holding",
     "reason": "market cap below minimum"
@@ -1850,7 +1858,7 @@
   "BMI": {
     "checked": "2026-12-31",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Badger Meter",
     "reason": "ok"
@@ -1880,9 +1888,9 @@
     "reason": "ok"
   },
   "BMY": {
-    "checked": "2026-12-15",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-15",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Bristol-Myers Squibb",
     "reason": "ok"
@@ -1952,9 +1960,9 @@
     "reason": "market cap below minimum"
   },
   "BPOP": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Popular",
     "reason": "ok"
@@ -2098,15 +2106,15 @@
   "BXSL": {
     "checked": "2026-12-28",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Blackstone Secured Lending Fund",
     "reason": "ok"
   },
   "BYD": {
-    "checked": "2026-12-24",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-24",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Boyd Gaming",
     "reason": "ok"
@@ -2130,7 +2138,7 @@
   "CAAP": {
     "checked": "2026-12-31",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Corp America Airports",
     "reason": "average dollar volume below minimum"
@@ -2176,9 +2184,9 @@
     "reason": "ok"
   },
   "CAPR": {
-    "checked": "2026-11-23",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-11-23",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Capricor Therapeutics",
     "reason": "market cap below minimum"
@@ -2232,17 +2240,17 @@
     "reason": "ok"
   },
   "CBGPY": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Close Brothers Group",
     "reason": "market cap below minimum"
   },
   "CBRRF": {
-    "checked": "2026-12-12",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-16",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Chain Bridge I",
     "reason": "market cap below minimum"
@@ -2408,9 +2416,9 @@
     "reason": "ok"
   },
   "CHGA": {
-    "checked": "2026-12-24",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Change Agents",
     "reason": "market cap below minimum"
@@ -2434,7 +2442,7 @@
   "CHHE": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "China Health Industries",
     "reason": "market cap below minimum"
@@ -2568,9 +2576,9 @@
     "reason": "ok"
   },
   "CLST": {
-    "checked": "2026-12-22",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-22",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Catalyst Bancorp",
     "reason": "market cap below minimum"
@@ -2730,7 +2738,7 @@
   "COGT": {
     "checked": "2026-12-30",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Cogent Biosciences",
     "reason": "ok"
@@ -2888,9 +2896,9 @@
     "reason": "market cap below minimum"
   },
   "CRM": {
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Salesforce",
     "reason": "watchlist"
@@ -2914,7 +2922,7 @@
   "CRMTQ": {
     "checked": "2026-12-28",
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "America's Car-Mart",
     "reason": "market cap below minimum"
@@ -3178,7 +3186,7 @@
   "DAIO": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Data I/O",
     "reason": "market cap below minimum"
@@ -3600,9 +3608,9 @@
     "reason": "ok"
   },
   "EGOXF": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Next.e.GO",
     "reason": "market cap below minimum"
@@ -3655,10 +3663,18 @@
     "name": "Enphase Energy",
     "reason": "ok"
   },
+  "ENS": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "EnerSys",
+    "reason": "ok"
+  },
   "EOLS": {
     "checked": "2026-12-29",
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Evolus Inc",
     "reason": "market cap below minimum"
@@ -3690,7 +3706,7 @@
   "EQH": {
     "checked": "2026-12-29",
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Equitable",
     "reason": "ok"
@@ -3706,7 +3722,7 @@
   "EROC": {
     "checked": "2026-12-30",
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "ERock",
     "reason": "market cap below minimum"
@@ -3952,9 +3968,9 @@
     "reason": "market cap below minimum"
   },
   "FICO": {
-    "checked": "2026-12-24",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-25",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Fair Isaac",
     "reason": "ok"
@@ -3970,7 +3986,7 @@
   "FIGS": {
     "checked": "2026-12-30",
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Figs",
     "reason": "ok"
@@ -4055,6 +4071,14 @@
     "name": "Flutter Entertainment",
     "reason": "ok"
   },
+  "FMX": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "Fomento Economico Mexicano",
+    "reason": "ok"
+  },
   "FN": {
     "checked": "2026-11-03",
     "first_seen": "2026-11-03",
@@ -4080,9 +4104,9 @@
     "reason": "market cap below minimum"
   },
   "FOA": {
-    "checked": "2026-12-18",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-21",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Finance of America Companies",
     "reason": "market cap below minimum"
@@ -4104,9 +4128,9 @@
     "reason": "ok"
   },
   "FRCOY": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-25",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Fast Retailing",
     "reason": "average dollar volume below minimum"
@@ -4134,6 +4158,14 @@
     "liquid": false,
     "name": "Fresh Tracks Therapeutics",
     "reason": "lookup failed: KeyError"
+  },
+  "FSHP": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": false,
+    "name": "Flag Ship",
+    "reason": "market cap below minimum"
   },
   "FSLY": {
     "checked": "2026-11-05",
@@ -4186,7 +4218,7 @@
   "FVN": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Future Vision II Acquisition Corp",
     "reason": "market cap below minimum"
@@ -4226,7 +4258,7 @@
   "GANX": {
     "checked": "2026-12-31",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Gain Therapeutics",
     "reason": "market cap below minimum"
@@ -4264,9 +4296,9 @@
     "reason": "market cap below minimum"
   },
   "GECC": {
-    "checked": "2026-12-22",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Great Elm Capital",
     "reason": "market cap below minimum"
@@ -4432,17 +4464,17 @@
     "reason": "market cap below minimum"
   },
   "GOOGL": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Alphabet (Class A)",
     "reason": "watchlist"
   },
   "GOOS": {
-    "checked": "2026-12-18",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-24",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Canada Goose",
     "reason": "market cap below minimum"
@@ -4458,7 +4490,7 @@
   "GPI": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Group 1 Automotive",
     "reason": "ok"
@@ -4544,17 +4576,17 @@
     "reason": "ok"
   },
   "GTES": {
-    "checked": "2026-12-12",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-12",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Gates Industrial",
     "reason": "ok"
   },
   "GTIM": {
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-25",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Good Times Restaurants",
     "reason": "market cap below minimum"
@@ -4623,6 +4655,14 @@
     "name": "HA Sustainable Infrastructure Capital",
     "reason": "ok"
   },
+  "HAWK": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "Hawkeye 360",
+    "reason": "ok"
+  },
   "HCA": {
     "checked": "2026-10-27",
     "first_seen": "2026-10-27",
@@ -4658,7 +4698,7 @@
   "HERE": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Here Group",
     "reason": "market cap below minimum"
@@ -4842,7 +4882,7 @@
   "HTI": {
     "checked": "2026-12-29",
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "High-Trend International Group",
     "reason": "no market-cap/volume data"
@@ -4872,12 +4912,20 @@
     "reason": "ok"
   },
   "HUN": {
-    "checked": "2026-11-03",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-11-03",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Huntsman",
     "reason": "market cap below minimum"
+  },
+  "HWC": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "Hancock Whitney",
+    "reason": "ok"
   },
   "HWM": {
     "checked": "2026-10-29",
@@ -5040,9 +5088,9 @@
     "reason": "market cap below minimum"
   },
   "INOD": {
-    "checked": "2026-11-06",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-09",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Innodata",
     "reason": "market cap below minimum"
@@ -5178,7 +5226,7 @@
   "ITIC": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Investors Title",
     "reason": "market cap below minimum"
@@ -5191,10 +5239,18 @@
     "name": "Itau Unibanco Holding",
     "reason": "ok"
   },
+  "ITW": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "Illinois Tool Works",
+    "reason": "ok"
+  },
   "IVCBF": {
     "checked": "2026-12-29",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Invest Acquisition Corp",
     "reason": "market cap below minimum"
@@ -5304,9 +5360,9 @@
     "reason": "market cap below minimum"
   },
   "JTKWY": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Just Eat Takeaway.com",
     "reason": "no market-cap/volume data"
@@ -5389,6 +5445,14 @@
     "last_seen": "2026-12-07",
     "liquid": true,
     "name": "Korn Ferry",
+    "reason": "ok"
+  },
+  "KGC": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "Kinross Gold",
     "reason": "ok"
   },
   "KGS": {
@@ -5895,6 +5959,14 @@
     "name": "Lyft",
     "reason": "ok"
   },
+  "LYNX": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": false,
+    "name": "Lyntris",
+    "reason": "market cap below minimum"
+  },
   "LYV": {
     "checked": "2026-11-05",
     "first_seen": "2026-11-05",
@@ -5951,6 +6023,14 @@
     "name": "Main Street Capital",
     "reason": "ok"
   },
+  "MALRY": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": false,
+    "name": "Mineral Resources",
+    "reason": "average dollar volume below minimum"
+  },
   "MAMA": {
     "checked": "2026-12-08",
     "first_seen": "2026-12-08",
@@ -5968,9 +6048,9 @@
     "reason": "average dollar volume below minimum"
   },
   "MATX": {
-    "checked": "2026-11-05",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-05",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Matson",
     "reason": "ok"
@@ -6047,10 +6127,18 @@
     "name": "MercadoLibre",
     "reason": "ok"
   },
+  "MET": {
+    "checked": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "liquid": true,
+    "name": "MetLife",
+    "reason": "ok"
+  },
   "META": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Meta Platforms",
     "reason": "watchlist"
@@ -6096,9 +6184,9 @@
     "reason": "ok"
   },
   "MICR": {
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Micron Solutions",
     "reason": "market cap below minimum"
@@ -6208,9 +6296,9 @@
     "reason": "ok"
   },
   "MNDY": {
-    "checked": "2026-12-22",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Monday.com",
     "reason": "ok"
@@ -6704,9 +6792,9 @@
     "reason": "market cap below minimum"
   },
   "NVDA": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Nvidia",
     "reason": "watchlist"
@@ -6720,9 +6808,9 @@
     "reason": "ok"
   },
   "NVO": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-11-04",
-    "last_seen": "2026-12-25",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Novo Nordisk",
     "reason": "ok"
@@ -6762,7 +6850,7 @@
   "NWSA": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "News Corp",
     "reason": "ok"
@@ -7002,7 +7090,7 @@
   "OTEX": {
     "checked": "2026-12-31",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Open Text",
     "reason": "ok"
@@ -7010,7 +7098,7 @@
   "OTLK": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Outlook Therapeutics",
     "reason": "market cap below minimum"
@@ -7200,9 +7288,9 @@
     "reason": "ok"
   },
   "PFGC": {
-    "checked": "2026-12-21",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-21",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Performance Food",
     "reason": "ok"
@@ -7632,9 +7720,9 @@
     "reason": "ok"
   },
   "RC": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Ready Capital",
     "reason": "market cap below minimum"
@@ -7688,9 +7776,9 @@
     "reason": "ok"
   },
   "REEMF": {
-    "checked": "2026-12-24",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Rare Element Resources",
     "reason": "market cap below minimum"
@@ -7986,7 +8074,7 @@
   "SAFT": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Safety Insurance",
     "reason": "market cap below minimum"
@@ -8250,7 +8338,7 @@
   "SKYD": {
     "checked": "2026-12-30",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Skydance",
     "reason": "ok"
@@ -8378,7 +8466,7 @@
   "SNFCA": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-29",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Security National Financial",
     "reason": "market cap below minimum"
@@ -8440,9 +8528,9 @@
     "reason": "market cap below minimum"
   },
   "SPCX": {
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "SpaceX",
     "reason": "ok"
@@ -8466,7 +8554,7 @@
   "SPRS": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Surge Components",
     "reason": "market cap below minimum"
@@ -8618,7 +8706,7 @@
   "SYBT": {
     "checked": "2026-12-30",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Stock Yards Bancorp",
     "reason": "average dollar volume below minimum"
@@ -8666,7 +8754,7 @@
   "TCCO": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Technical Communications",
     "reason": "market cap below minimum"
@@ -8880,9 +8968,9 @@
     "reason": "ok"
   },
   "TSLA": {
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "liquid": true,
     "name": "Tesla",
     "reason": "watchlist"
@@ -8986,7 +9074,7 @@
   "UA": {
     "checked": "2026-12-29",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Under Armour (Class C)",
     "reason": "market cap below minimum"
@@ -9186,7 +9274,7 @@
   "VALU": {
     "checked": "2026-12-28",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "Value Line",
     "reason": "market cap below minimum"
@@ -9706,7 +9794,7 @@
   "YSS": {
     "checked": "2026-12-31",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "liquid": false,
     "name": "York Space Systems",
     "reason": "market cap below minimum"
